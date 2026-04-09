@@ -1,3 +1,6 @@
+[![Download Latest EXE](https://img.shields.io/badge/Download-Latest_Executable-blue?style=for-the-badge&logo=windows)](https://github.com/LucasAlmeida1396/hotkey-manager/releases/latest)
+![License](https://img.shields.io/github/license/LucasAlmeida1396/hotkey-manager?style=for-the-badge)
+
 # ⚡ Windows Hotkey Manager
 
 A professional, high-performance Windows desktop application built with **Python (PySide6)** to manage global keyboard shortcuts. This tool allows users to bind custom key combinations to launch executable files, run scripts with arguments, open folders, or trigger URLs—all while running silently in the system tray.
